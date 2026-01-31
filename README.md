@@ -15,5 +15,4 @@ Demonstration of DDT using Excel and Cross-browser testing on BrowserStack.
 2. Run the script: `python main.py`
 
 ## Results
-- Video link: [Вставьте ссылку на видео из BrowserStack]
 - Logs: Execution results are stored in the terminal and cloud dashboard.
